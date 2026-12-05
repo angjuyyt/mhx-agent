@@ -1,5 +1,9 @@
 # MHX — Multi-Instance Android GUI Agent & Orchestration Runtime
 
+[![CI](https://github.com/angjuyyt/mhx-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/angjuyyt/mhx-agent/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](pyproject.toml)
+
 **MHX** is a Linux-native, low-latency Android GUI Agent runtime and declarative visual automation framework designed for long-horizon, multi-device mobile workflows (automated QA, parallel app testing, and LLM/VLM-driven UI orchestration).
 
 Built for running **5+ isolated Android 13 containers (`redroid`)** concurrently on a single Linux host with GPU acceleration, MHX decouples high-level LLM reasoning (such as **Grok**) from deterministic, zero-hardcoded-coordinate UI execution.
