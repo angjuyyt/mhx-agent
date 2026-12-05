@@ -1,0 +1,21 @@
+screen: home_screen
+priority: 10
+allow_back: false
+detect:
+  any_of:
+    - source: ocr
+      text: "Dashboard"
+      roi: [0, 0, 1280, 72]
+      anchor: tl
+    - source: uia
+      resource_id: "com.example.app:id/home_root"
+rois:
+  top_bar:
+    box: [0, 0, 1280, 72]
+    anchor: tl
+controls:
+  settings_btn:
+    box: [1200, 16, 1264, 64]
+    anchor: tr
+    ocr_text: "Settings"
+    resource_id: "com.example.app:id/btn_settings"

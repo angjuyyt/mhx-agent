@@ -1,0 +1,18 @@
+screen: settings_panel
+priority: 30
+allow_back: true
+detect:
+  all_of:
+    - source: ocr
+      text: "Preferences"
+      roi: [360, 80, 920, 140]
+      anchor: center
+rois:
+  header:
+    box: [360, 80, 920, 140]
+    anchor: center
+controls:
+  close_btn:
+    box: [880, 88, 924, 132]
+    anchor: center
+    ocr_text: "Close"

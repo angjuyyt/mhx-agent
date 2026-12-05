@@ -1,0 +1,18 @@
+screen: exit_confirm
+priority: 100
+allow_back: false
+detect:
+  any_of:
+    - source: ocr
+      text: "Exit Application"
+      roi: [420, 220, 860, 290]
+      anchor: center
+rois:
+  dialog_title:
+    box: [420, 220, 860, 290]
+    anchor: center
+controls:
+  cancel_btn:
+    box: [460, 420, 610, 476]
+    anchor: center
+    ocr_text: "Cancel"

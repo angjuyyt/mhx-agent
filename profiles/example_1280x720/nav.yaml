@@ -1,0 +1,13 @@
+edges:
+  - from: home_screen
+    to: settings_panel
+    via: settings_btn
+    timeout_s: 3.0
+  - from: settings_panel
+    to: home_screen
+    via: close_btn
+    timeout_s: 3.0
+  - from: exit_confirm
+    to: home_screen
+    via: cancel_btn
+    timeout_s: 3.0

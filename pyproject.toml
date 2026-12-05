@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mhx-agent"
+version = "0.2.0"
+description = "Linux-native multi-instance Android GUI Agent & declarative visual orchestration runtime"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "PyYAML>=6.0",
+    "opencv-python-headless>=4.8",
+]
+
+[project.optional-dependencies]
+ocr = ["rapidocr-onnxruntime>=1.3"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+mhx = "mhx.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["mhx*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
